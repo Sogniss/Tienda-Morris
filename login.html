@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <!--Sirve para que en la esquina de la pagina, arriba se vea el icono-->
+     <link rel="icon" type="image/png" href="img/favicon.png"> <!--SI esta ./img no lo lee github!!! 
+     o tamien si tenia doble png-->
+
+     
+     <link rel="stylesheet" href="stylelogin.css">
+     <!--Estilo 1 de letras sacadas de google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <!--Estilo 2 de letras sacadas de google fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header id="barrita">
+        <h1>Tienda Morris</h1>
+         
+        <a href="index.html" class="btn">🔙 Volver al inicio</a>
+        
+        
+    </header>
+    <div class="container"> 
+     <h2>Login-Tienda Morris</h2>
+    <input type="text" id="user" placeholder="usuario"> <br>
+    <input type="password" id="pin" placeholder="PIN"> <br>
+    <button onclick="entrar()">Ingresar</button>
+    <img class="gatos" src="img/login2.jpg">
+    <p id="message"></p>
+    
+    </div>
+ 
+</body>
+<script src="idb.min.js"></script>
+<script src="app.js"></script>
+<script src="Login.js"></script> </html>

@@ -1,0 +1,324 @@
+/* --- Estilos Globales Cyberpunk para Login --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Fuente tecnológica unificada */
+    font-family: 'Share Tech Mono', monospace, sans-serif;
+    background-color: #000000; /* Negro puro */
+    color: #f2e9e9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 90px;
+    min-height: 100vh;
+}
+
+/* --- Barra superior (#barrita) --- */
+#barrita {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0a0a0a; /* Negro muy oscuro */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    /* Sombra de neón rojo en la parte superior */
+    box-shadow: 0px 0px 10px rgba(255, 51, 51, 0.5); 
+    border-bottom: 2px solid #ff3333; /* Línea de neón */
+    z-index: 1000;
+}
+
+#barrita h1 {
+    color: #ff3333; /* Rojo neón vibrante */
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 0 0 8px rgba(255, 51, 51, 0.8);
+}
+
+/* Botones en la Barra Superior */
+#barrita .btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background: #000000; /* Fondo negro */
+    color: #ff3333; /* Texto neón */
+    border: 1px solid #ff3333;
+    border-radius: 3px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    box-shadow: 0 0 5px rgba(255, 51, 51, 0.5);
+}
+
+#barrita .btn:hover {
+    background: #ff3333; /* Inversión de color al hacer hover */
+    color: #000000;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 51, 51, 0.9);
+}
+
+ 
+/* --- Contenedor de Login (.container) --- */
+.container {
+    background-color: #0a0a0a; /* Fondo oscuro del módulo */
+    padding: 40px;
+    border-radius: 5px; /* Bordes más afilados */
+    /* El brillo neón más importante */
+    box-shadow: 0px 0px 20px rgba(255, 51, 51, 0.7); 
+    border: 1px solid #cc0000; /* Borde rojo profundo */
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #ff3333; /* Rojo neón */
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(255, 51, 51, 0.8);
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px; /* Un poco más de padding */
+    margin: 10px 0;
+    
+    background-color: #000000; /* Fondo negro en el input */
+    color: #ff3333; /* Texto que parece de terminal */
+    border: 1px solid #cc0000; /* Borde profundo */
+    border-radius: 3px;
+    font-size: 1rem;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+input::placeholder {
+    color: #777777; /* Placeholder más discreto */
+}
+
+input:focus {
+    outline: none; 
+    /* Brillo y borde de neón al enfocar */
+    border: 2px solid #ff3333; 
+    background-color: #0a0a0a;
+    box-shadow: 0 0 10px rgba(255, 51, 51, 0.6);
+}
+  
+/* Imagen (Gatos) */
+.container img.gatos {
+    width: 255px; 
+    height: 255px; 
+    object-fit: cover;
+    border-radius: 5px; 
+    margin: 25px auto 15px auto; 
+    border: 4px solid #cc0000; 
+    display: block; 
+    /* Brillo de neón en la imagen */
+    box-shadow: 0 0 15px rgba(255, 51, 51, 0.8);
+    transition: box-shadow 0.3s;
+}
+.container img.gatos:hover {
+    box-shadow: 0 0 25px rgba(255, 51, 51, 1);
+}
+
+/* Botón de Login */
+button {
+    width: 100%;
+    padding: 14px; /* Un poco más grande */
+    margin-top: 25px;
+    
+    background: #ff3333; /* Fondo sólido neón */
+    color: #000000; /* Texto oscuro */
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    /* Sombra de neón fuerte */
+    box-shadow: 0 0 15px rgba(255, 51, 51, 0.9); 
+}
+
+button:hover {
+    background: #cc0000; /* Rojo más oscuro en hover */
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(255, 51, 51, 1); /* Brillo máximo */
+    color: #f2e9e9; /* Texto se aclara */
+}
+
+/* Mensaje de Error/Información */
+#message {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #ff7777; /* Rojo neón ligeramente más suave */
+    text-shadow: 0 0 3px rgba(255, 51, 51, 0.5);
+}
+
+/* Ajustes para móviles */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    height: auto;
+  }
+
+  header.barrita nav a {
+    font-size: 0.9rem; 
+  }
+
+  .contenedor {
+    flex-direction: column; 
+    padding: 10px;
+    gap: 15px;
+  }
+
+  .contenedor > div {
+    width: 100%; 
+  }
+
+  img {
+    height: auto; 
+    max-height: 250px;
+  }
+
+  .descripcion p:first-child {
+    font-size: 1rem;
+  }
+
+  .descripcion p:nth-child(2) {
+    font-size: 0.85rem;
+  }
+
+  .descripcion .precio {
+    font-size: 1.3rem;
+  }
+
+  .descripcion button {
+    width: 90%; 
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+
+  main.centro h1 {
+    font-size: 1.8rem;
+  }
+
+  main.centro p {
+    font-size: 0.95rem;
+  }
+
+  main.centro img.gatos {
+    max-width: 80%; 
+  }
+
+  .buscar input[type="text"] {
+    width: 100%; 
+  }
+
+  .buscar .btn {
+    width: 100%;
+    padding: 12px 0;
+  }
+}
+
+/* Ajustes para pantallas muy pequeñas (<480px) */
+@media (max-width: 480px) {
+  header {
+    font-size: 0.9rem;
+  }
+
+  .contenedor > div {
+    width: 100%;
+  }
+
+  .descripcion button {
+    font-size: 0.9rem;
+    padding: 8px 0;
+  }
+
+  .buscar input[type="text"], .buscar .btn {
+    font-size: 0.9rem;
+  }
+}
+
+/* Ajustes para tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  header {
+    flex-wrap: wrap; 
+    gap: 20px;
+    padding: 10px 20px;
+    height: auto;
+  }
+
+  header.barrita nav a {
+    font-size: 1rem; 
+    margin: 0.5rem;
+  }
+
+  .contenedor {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+  }
+
+  .contenedor > div {
+    width: 45%; 
+  }
+
+  img {
+    max-height: 300px; 
+    height: auto;
+  }
+
+  .descripcion p:first-child {
+    font-size: 1.05rem;
+  }
+
+  .descripcion p:nth-child(2) {
+    font-size: 0.9rem;
+  }
+
+  .descripcion .precio {
+    font-size: 1.4rem;
+  }
+
+  .descripcion button {
+    width: 80%; 
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+
+  main.centro h1 {
+    font-size: 2rem;
+  }
+
+  main.centro p {
+    font-size: 1rem;
+  }
+
+  main.centro img.gatos {
+    max-width: 50%;
+  }
+
+  .buscar input[type="text"] {
+    width: 90%;
+  }
+
+  .buscar .btn {
+    width: auto;
+    padding: 12px 25px;
+  }
+}

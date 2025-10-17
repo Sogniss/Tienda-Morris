@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador - Tienda Morris</title>
+    <!--Sirve para que en la esquina de la pagina, arriba se vea el icono-->
+     <link rel="icon" type="image/png" href="img/favicon.png">  <!--SI esta ./img no lo lee github!!! 
+     o tamien si tenia doble png  ./img/favicon.png.png"img/favicon.png.png"-->
+
+
+    <link rel="stylesheet" href="styleadmin.css">
+</head>
+<body>
+
+<header id="barrita">
+    <h1>Tienda Morris</h1>
+    <a href="index.html" class="btn">🔙 Volver al inicio</a>
+</header>
+
+<main >
+
+     
+    <div class="contenedor">
+      <div class="añadir">
+        <h2>Añadir Productos</h2>
+        <form id="formaddproductito">     <!--nos ayuda a que se cree un formulario y envia los datitos del usuario al servidor o al js-->
+        <label for="prodNombre">Nombre:</label>
+        <input type="text" id="prodNombre" placeholder="Nombre del producto" />
+
+        <label for="prodPrecio">Precio:</label>
+        <input type="number" id="prodPrecio" placeholder="Precio del producto" />
+
+        <label for="prodImagen">Imagen:</label>
+        <input type="text" id="prodImagen" placeholder="URL de la imagen" />
+
+        <label for="prodDesc">Descripción:</label>
+        <input type="text" id="prodDesc" placeholder="Descripción del producto" />
+
+        <button id="btnGuardar">Añadir productos</button>
+        </form>
+      </div>
+        
+        <div class="borrar">
+            <h2>Borrar Productos</h2>
+            <form id="formborrar">     <!-- ayuda a que se cree un formulario y envia los datitos del usuario al servidor o al js-->
+                <label for="prodNombre">Nombre:</label>
+        <input type="text" id="deleteprodNombre" placeholder="Nombre del producto" />
+
+        <label for="prodPrecio">Precio:</label>
+        <input type="number" id="deleteprodPrecio" placeholder="Precio del producto" />
+
+        <label for="prodImagen">Imagen:</label>
+        <input type="text" id="deleteprodImagen" placeholder="URL de la imagen" />
+
+        <label for="prodDesc">Descripción:</label>
+        <input type="text" id="deleteprodDesc" placeholder="Descripción del producto" />
+
+        <button id="btnDel">Eliminar productos</button>
+
+            </form>
+
+        </div>
+
+
+
+        <div class="productitos">
+            <h2>Catalogo de tienda Morris</h2>
+            <div class="mostrar" id="contenedor">
+                
+            </div>
+        </div>
+    </div>    
+</main>
+
+
+<script src="idb.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

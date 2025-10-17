@@ -1,0 +1,377 @@
+/* --- Estilos Globales Cyberpunk --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Cambio a una fuente monoespaciada/tecnológica si está disponible */
+  font-family: 'Share Tech Mono', monospace, sans-serif;
+  background-color: #000000; /* Negro puro para máximo contraste */
+  color: #f2e9e9; /* Texto claro */
+  padding-top: 90px;
+}
+img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 5px; /* Bordes menos redondeados */
+  border: 1px solid #cc0000; /* Borde sutil de contorno */
+}
+
+/* --- Encabezado --- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 70px;
+  top: 0;
+  position: fixed;
+  width: 100%;
+  background-color: #0a0a0a; /* Negro muy oscuro */
+  box-shadow: 0px 0px 20px rgba(255, 51, 51, 0.4); /* Sombra de neón roja */
+  z-index: 1000;
+  border-bottom: 1px solid #ff3333; /* Línea de neón en la parte inferior */
+}
+
+header h1 {
+  color: #ff3333; /* Rojo neón vibrante */
+  font-size: 1.8rem;
+  letter-spacing: 2px; /* Aumento el espaciado para un efecto tecnológico */
+  text-shadow: 0 0 10px rgba(255, 51, 51, 0.8); /* Brillo de neón en el título */
+  text-transform: uppercase;
+}
+
+/* --- Botón General de Header (.btn) --- */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  background: #000000; /* Fondo negro */
+  color: #ff3333; /* Texto rojo neón */
+  border: 1px solid #ff3333;
+  border-radius: 3px; /* Bordes más afilados */
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  box-shadow: 0 0 5px rgba(255, 51, 51, 0.5);
+}
+.btn:hover {
+  background: #ff3333; /* Inversión de color al hacer hover */
+  color: #000000; /* Texto se oscurece */
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 51, 51, 0.9); /* Brillo más intenso */
+}
+
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+/* --- Contenedores de Formulario y Productos --- */
+.añadir, .editar, .borrar, .productitos {
+  background: #0a0a0a; /* Fondo negro muy oscuro */
+  border: 1px solid #cc0000; /* Borde rojo profundo */
+  border-radius: 5px;
+  padding: 25px; /* Aumento un poco el padding */
+  width: 320px;
+  box-shadow: 0px 0px 15px rgba(255, 51, 51, 0.3); /* Brillo sutil */
+  transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+}
+
+.añadir:hover, .editar:hover, .borrar:hover {
+  transform: translateY(-5px);
+  background: #1a0000; /* Un rojo muy oscuro al hacer hover */
+  box-shadow: 0px 0px 25px rgba(255, 51, 51, 0.8); /* Brillo intenso en hover */
+}
+
+.añadir h2, .editar h2, .borrar h2, .productitos h2 {
+  color: #ff3333; /* Títulos en rojo neón */
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 0 5px rgba(255, 51, 51, 0.7); /* Brillo de neón */
+  text-transform: uppercase;
+}
+
+/* --- Formularios e Inputs --- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Aumento el espacio entre elementos */
+}
+
+label {
+  font-size: 1rem;
+  color: #f2e9e9;
+  margin-top: 5px;
+  text-transform: uppercase;
+}
+
+input {
+  padding: 12px;
+  border-radius: 3px;
+  border: 1px solid #cc0000;
+  background: #000000; /* Fondo del input negro puro */
+  color: #ff3333; /* Texto que escribes en rojo neón */
+  font-size: 0.95rem;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+input:focus {
+  outline: none;
+  border-color: #ff3333; /* Borde neón al enfocarse */
+  background: #0a0a0a;
+  box-shadow: 0 0 10px rgba(255, 51, 51, 0.8); /* Brillo de neón al enfocarse */
+}
+
+/* --- Botón de Enviar Formulario --- */
+form button {
+  /* Usamos un color plano con brillo intenso en lugar de un degradado sutil */
+  background: #ff3333;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  color: #000000; /* Texto oscuro sobre el neón */
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(255, 51, 51, 0.9);
+}
+
+form button:hover {
+  background: #cc0000;
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px #ff3333; /* Brillo de neón aún más fuerte */
+  color: #f2e9e9; /* Texto claro al hacer hover */
+}
+
+
+.productitos {
+  width: 90%;
+  max-width: 1100px;
+  /* Mantenemos grid-column: 1 / -1; si estás usando grid, asumo que sí */
+}
+
+.productitos h2 {
+  margin-bottom: 20px;
+}
+
+.mostrar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* --- Botón Editar (Estilo Cyberpunk NEÓN Rojo/Negro) --- */
+.btn-editar {
+  background-color: #0a0a0a; 
+  color: #ff3333; 
+  border: 1px solid #ff3333; 
+  padding: 8px 16px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  font-family: 'Share Tech Mono', monospace;
+  box-shadow: 0 0 5px rgba(255, 51, 51, 0.5); 
+}
+
+.btn-editar:hover {
+  background-color: #ff3333; 
+  color: #0a0a0a; 
+  box-shadow: 0 0 15px rgba(255, 51, 51, 0.8); 
+}
+
+/* --- Botón Borrar (Estilo Cyberpunk NEÓN Rojo/Negro) --- */
+.btn-borrar {
+  background-color: #0a0a0a; 
+  color: #cc0000; 
+  border: 1px solid #cc0000; 
+  padding: 8px 16px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  font-family: 'Share Tech Mono', monospace;
+  box-shadow: 0 0 5px rgba(204, 0, 0, 0.5); 
+}
+
+.btn-borrar:hover {
+  background-color: #cc0000; 
+  color: #0a0a0a; 
+  box-shadow: 0 0 15px rgba(204, 0, 0, 0.8); 
+}
+
+
+
+
+/* Ajustes para móviles */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px; /* Menor espacio entre links */
+    padding: 10px;
+    height: auto;
+  }
+
+  header.barrita nav a {
+    font-size: 0.9rem; /* Letras más pequeñas */
+    margin: 0.5rem 0;
+  }
+
+  .contenedor {
+    flex-direction: column; /* Una columna para móviles */
+    padding: 10px;
+    gap: 15px;
+  }
+
+  .contenedor > div {
+    width: 100%; /* Ocupa todo el ancho disponible */
+  }
+
+  img {
+    height: auto; /* Que la imagen respete la proporción */
+    max-height: 250px;
+  }
+
+  .descripcion p:first-child {
+    font-size: 1rem;
+  }
+
+  .descripcion p:nth-child(2) {
+    font-size: 0.85rem;
+  }
+
+  .descripcion .precio {
+    font-size: 1.3rem;
+  }
+
+  .descripcion button {
+    width: 90%; /* Botón más ancho en móviles */
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+
+  main.centro h1 {
+    font-size: 1.8rem;
+  }
+
+  main.centro p {
+    font-size: 0.95rem;
+  }
+
+  main.centro img.gatos {
+    max-width: 80%; /* Más grande y centrado */
+  }
+
+  .buscar input[type="text"] {
+    width: 100%; /* Se ajusta al ancho del contenedor */
+  }
+
+  .buscar .btn {
+    width: 100%;
+    padding: 12px 0;
+  }
+}
+
+/* Ajustes para pantallas muy pequeñas (<480px) */
+@media (max-width: 480px) {
+  header {
+    font-size: 0.9rem;
+  }
+
+  .contenedor > div {
+    width: 100%;
+  }
+
+  .descripcion button {
+    font-size: 0.9rem;
+    padding: 8px 0;
+  }
+
+  .buscar input[type="text"], .buscar .btn {
+    font-size: 0.9rem;
+  }
+}
+
+/* Ajustes para tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  header {
+    flex-wrap: wrap; 
+    gap: 20px;
+    padding: 10px 20px;
+    height: auto;
+  }
+
+  header.barrita nav a {
+    font-size: 1rem; 
+    margin: 0.5rem;
+  }
+
+  .contenedor {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+  }
+
+  .contenedor > div {
+    width: 45%; 
+  }
+
+  img {
+    max-height: 300px; 
+    height: auto;
+  }
+
+  .descripcion p:first-child {
+    font-size: 1.05rem;
+  }
+
+  .descripcion p:nth-child(2) {
+    font-size: 0.9rem;
+  }
+
+  .descripcion .precio {
+    font-size: 1.4rem;
+  }
+
+  .descripcion button {
+    width: 80%; /* Botones más anchos pero no tan grandes */
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+
+  main.centro h1 {
+    font-size: 2rem;
+  }
+
+  main.centro p {
+    font-size: 1rem;
+  }
+
+  main.centro img.gatos {
+    max-width: 50%;
+  }
+
+  .buscar input[type="text"] {
+    width: 90%;
+  }
+
+  .buscar .btn {
+    width: auto;
+    padding: 12px 25px;
+  }
+}
+
